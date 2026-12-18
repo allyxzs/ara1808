@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380">
+<rect width="760" height="380" rx="18" fill="#04121a"/>
+<text x="40" y="42" fill="#f4f6fb" font-family="sans-serif" font-size="19" font-weight="700">Charge level along the route (demo trip)</text>
+<rect x="48.0" y="80.0" width="154.0" height="240.0" rx="8" fill="#22d3ee"/>
+<text x="125.0" y="72.0" fill="#22d3ee" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">90%</text>
+<text x="125.0" y="344" fill="#a7b0c2" font-family="sans-serif" font-size="13" text-anchor="middle">start</text>
+<rect x="218.0" y="106.7" width="154.0" height="213.3" rx="8" fill="#818cf8"/>
+<text x="295.0" y="98.7" fill="#22d3ee" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">80%</text>
+<text x="295.0" y="344" fill="#a7b0c2" font-family="sans-serif" font-size="13" text-anchor="middle">stop 1</text>
+<rect x="388.0" y="106.7" width="154.0" height="213.3" rx="8" fill="#22d3ee"/>
+<text x="465.0" y="98.7" fill="#22d3ee" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">80%</text>
+<text x="465.0" y="344" fill="#a7b0c2" font-family="sans-serif" font-size="13" text-anchor="middle">stop 2</text>
+<rect x="558.0" y="188.4" width="154.0" height="131.6" rx="8" fill="#818cf8"/>
+<text x="635.0" y="180.4" fill="#22d3ee" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="middle">49%</text>
+<text x="635.0" y="344" fill="#a7b0c2" font-family="sans-serif" font-size="13" text-anchor="middle">arrival</text>
+</svg>
