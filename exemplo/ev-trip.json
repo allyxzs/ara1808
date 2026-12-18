@@ -1,0 +1,11 @@
+{
+  "distance_km": 640,
+  "battery_kwh": 62,
+  "consumption_kwh_100km": 17.5,
+  "start_soc": 90,
+  "min_soc": 10,
+  "target_soc": 80,
+  "charge_power_kw": 120,
+  "price_per_kwh": 0.45,
+  "avg_speed_kmh": 95
+}
